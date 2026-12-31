@@ -1,7 +1,7 @@
 # ==== VARIANT CONFIG START ====
 name: Build ImmWrt-v9.0.0-LTS-no-xray
 env:
-  IMMORTALWRT_VERSION: v25.12.2
+  IMMORTALWRT_VERSION: v25.12.3
   INCLUDE_XRAY: "false"
   INCLUDE_SS_RUST: "false"
   RUST_PREBUILT: "false"
@@ -9,7 +9,7 @@ env:
   RELEASE_TAG_PREFIX: v9.0.0-LTS
   RELEASE_TITLE: "ImmWrt v9.0.0-LTS (TSAR BOMBA SEALED)"
   RELEASE_HEADING: "🔒 v9.0.0-LTS TSAR BOMBA SEALED (Ubuntu 26.04 + Master Rust + SDC v1.4 + Xray Decoupled)"
-  BRANCH_LABEL: v25.12.2-LTS
+  BRANCH_LABEL: v25.12.3-LTS
 # ==== VARIANT CONFIG END ====
 
 on:
